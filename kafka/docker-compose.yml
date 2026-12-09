@@ -51,13 +51,12 @@ services:
       - local-network
 
   kafka-exporter:
-    image: danielqsj/kafka-exporter:latest
+    image: danielqsj/kafka-exporter:v1.11.0
     container_name: kafka_exporter
     restart: unless-stopped
 
     command:
       - --kafka.server=kafka:29093
-      - --kafka.topic过滤器=.*
 
     ports:
       - "127.0.0.1:9308:9308"

@@ -1,6 +1,6 @@
 services:
   minio:
-    image: cgr.dev/chainguard/minio
+    image: cgr.dev/chainguard/minio:0.20261207
     #ports:
     #  - '9000:9000'
     #  - '9001:9001'
@@ -17,7 +17,7 @@ services:
       - minio-data:/data
 
   minio-createbucket:
-    image: cgr.dev/chainguard/minio-client:latest-dev
+    image: cgr.dev/chainguard/minio-client:0.20250813
     depends_on:
       minio:
         condition: service_healthy

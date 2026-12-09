@@ -19,7 +19,7 @@ services:
 
   caddy:
     container_name: supabase-caddy
-    image: caddy:2
+    image: caddy:2.10.2
     restart: unless-stopped
     ports:
       - "80:80"

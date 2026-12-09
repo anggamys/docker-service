@@ -1,6 +1,6 @@
 services:
   9router:
-    image: decolua/9router:latest
+    image: decolua/9router:0.5.128
     container_name: 9router
     restart: unless-stopped
 
@@ -31,7 +31,7 @@ services:
       - no-new-privileges:true
 
   headroom:
-    image: ghcr.io/chopratejas/headroom:latest
+    image: ghcr.io/chopratejas/headroom:0.45.0
     container_name: headroom
     restart: unless-stopped
 
